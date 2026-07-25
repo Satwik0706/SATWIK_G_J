@@ -28,7 +28,7 @@
     "id": "project-2",
     "title": "Smart School Management System",
     "description": "An AI-powered multi-user school management platform designed for administrators, teachers, students, and parents, featuring automated timetable generation, attendance management, academic tracking, and smart campus services.",
-    "image": "/images/projects/project2.png",
+    "image": "/images/projects/Project2.png",
     "tech": [
       "React.js",
       "Node.js",
