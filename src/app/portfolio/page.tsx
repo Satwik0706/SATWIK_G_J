@@ -156,7 +156,7 @@ export default function PortfolioPage() {
                     <div>
                       <p className="font-medium">{a.title}</p>
                       <p className="text-sm text-muted mt-1">{a.description}</p>
-                      <p className="text-xs text-muted mt-2">{a.date}</p>
+                      <p className="text-xs text-muted mt-2">{a.year}</p>
                     </div>
                   </div>
                 </Reveal>
