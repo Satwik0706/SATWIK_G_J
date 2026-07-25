@@ -1,0 +1,91 @@
+{
+  "name": "Satwik G J",
+  "shortName": "Satwik",
+  "title": "Software Engineer & Builder",
+  "tagline": "I design and build thoughtful software — from idea to production.",
+
+  "bio": "I'm Satwik G J, a Computer Science student at BMS College of Engineering who enjoys building meaningful software, solving complex problems, and continuously improving through learning. I believe technology is most powerful when it creates real impact in people's lives.",
+
+  "location": "Bengaluru, India",
+  "email": "satwikjoshi98@gmail.com",
+  "phone": "+91 7975369341",
+
+  "avatar": "/images/avatar.svg",
+  "resumeUrl": "/resume/SATWIK.pdf",
+
+  "journey": "My journey began with curiosity about how software works behind the scenes. That curiosity evolved into building full-stack applications, solving algorithmic challenges, exploring artificial intelligence, and continuously learning modern technologies. Every project has strengthened both my technical skills and my passion for engineering.",
+
+  "philosophy": "I believe great software is built with discipline, curiosity, empathy, and continuous improvement. Every challenge is another opportunity to learn, build, and become better than yesterday.",
+
+  "currentGoals": [
+    "Become a world-class Software Engineer",
+    "Secure a Software Engineering role at a leading product-based company",
+    "Master Data Structures and Algorithms",
+    "Master System Design",
+    "Build impactful AI-powered applications",
+    "Contribute to Open Source",
+    "Continue learning every single day"
+  ],
+
+  "leadership": "I aspire to become the kind of engineer who not only builds great products but also inspires and mentors others. I believe leadership is earned through responsibility, consistency, and helping the people around you grow.",
+
+  "hobbies": [
+    "PC Gaming",
+    "Cricket",
+    "Football",
+    "Exploring New Technologies",
+    "Kannada Article Writing",
+    "Problem Solving",
+    "Helping Others",
+    "Leadership Activities"
+  ],
+
+  "principles": [
+    "Do not be sorry. Be better.",
+    "Open your heart to it.",
+    "The culmination of love is grief... yet we love despite the inevitable.",
+    "We must be better.",
+    "To grieve deeply is to have loved fully.",
+    "Strength exists to protect, not to dominate.",
+    "Control your anger. Do not let it control you.",
+    "A calm mind makes better decisions.",
+    "Every failure is another lesson.",
+    "Face your fears instead of running from them.",
+    "True courage is doing what is right even when it is difficult.",
+    "Knowledge without action has little value.",
+    "Respect is earned through actions, never demanded.",
+    "Growth comes from accepting responsibility.",
+    "Build a legacy that others will remember with pride.",
+    "Discipline beats motivation.",
+    "Consistency creates excellence.",
+    "Our choices shape who we become.",
+    "Never stop becoming better."
+  ],
+
+  "favoriteBooks": [
+    {
+      "title": "Atomic Habits",
+      "author": "James Clear"
+    },
+    {
+      "title": "The Pragmatic Programmer",
+      "author": "Andrew Hunt & David Thomas"
+    },
+    {
+      "title": "Deep Work",
+      "author": "Cal Newport"
+    },
+    {
+      "title": "Zero to One",
+      "author": "Peter Thiel"
+    }
+  ],
+
+  "favoriteGames": [
+    "God of War (2018)",
+    "God of War Ragnarök",
+    "Red Dead Redemption 2",
+    "Minecraft",
+    "Valorant"
+  ]
+}

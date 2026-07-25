@@ -1,0 +1,21 @@
+[[
+  {
+    "id": "hackathon-1",
+    "name": "Sky Hack 2.0",
+    "year": "2026",
+    "role": "Participant",
+    "team": "Team Name",
+    "project": "Your Project Name",
+    "description": "Participated in a 24-hour national-level hackathon, collaborating with teammates to design and develop an innovative software solution under tight time constraints.",
+    "technologies": [
+      "React",
+      "FastAPI",
+      "PostgreSQL",
+      "Gemini API"
+    ],
+    "achievement": "Participant",
+    "certificate": "",
+    "github": "",
+    "demo": ""
+  }
+]]

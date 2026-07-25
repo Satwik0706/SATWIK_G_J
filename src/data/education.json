@@ -1,0 +1,26 @@
+[
+  {
+    "id": "Engineering ",
+    "degree": "B.E. in Computer Science",
+    "institution": "BMS COLLEGE OF ENGINNERING ",
+    "duration": "2024 - 2028",
+    "score": "CGPA: 9.45 / 10",
+    "description": "Coursework in Data Structures, Algorithms, OS, DBMS, Computer Networks and Software Engineering."
+  },
+  {
+    "id": "PUC",
+    "degree": "Pre-University (PCMC)",
+    "institution": "Karkala Janasudha PU College",
+    "duration": "2022 - 2024",
+    "score": "Percentage: 98.33%",
+    "description": "Focused on Physics, Chemistry, Mathematics and Computer Science."
+  },
+  {
+    "id": "CLASS-10",
+    "degree": "Secondary Education",
+    "institution": "Shri Sathya Sai Loka Seva Vidhya Kendra Alike",
+    "duration": "2019 - 2022",
+    "score": "Percentage: 94%",
+    "description": "Built the foundation for logical thinking and problem solving."
+  }
+]

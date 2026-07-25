@@ -1,0 +1,76 @@
+[
+  {
+    "id": "project-1",
+    "title": "Smart Expense Tracker with AI",
+    "description": "A full-stack AI-powered personal finance management platform that helps users track income and expenses, manage budgets, monitor savings goals, and receive intelligent financial insights using Google's Gemini API.",
+    "image": "/images/projects/project3.png",
+    "tech": [
+      "React.js",
+      "FastAPI",
+      "PostgreSQL",
+      "Gemini API",
+      "JWT Authentication"
+    ],
+    "github": "https://github.com/Satwik0706/SMART_EXPENCE_TRACKER",
+    "demo": "",
+    "features": [
+      "AI-powered spending insights using Gemini API",
+      "Income and expense tracking with categories",
+      "Budget planning and savings goals",
+      "Interactive financial analytics dashboard",
+      "CSV and PDF report export",
+      "Secure JWT authentication"
+    ],
+    "challenges": "One of the biggest challenges was integrating AI-generated financial recommendations while maintaining accurate transaction categorization and ensuring secure authentication. This was solved using structured prompts, efficient API handling, and JWT-based user authentication.",
+    "featured": true
+  },
+  {
+    "id": "project-2",
+    "title": "Smart School Management System",
+    "description": "An AI-powered multi-user school management platform designed for administrators, teachers, students, and parents, featuring automated timetable generation, attendance management, academic tracking, and smart campus services.",
+    "image": "/images/projects/project2.png",
+    "tech": [
+      "React.js",
+      "Node.js",
+      "MongoDB",
+      "Express.js",
+      "Gemini API"
+    ],
+    "github": "https://github.com/Satwik0706/SMART_SCHOOL_MANAGEMENT",
+    "demo": "",
+    "features": [
+      "AI-generated clash-free timetable scheduling",
+      "Role-based dashboards",
+      "Attendance and grade management",
+      "Live school bus tracking",
+      "Bulk student onboarding through Excel",
+      "Parent and teacher communication portal"
+    ],
+    "challenges": "Designing an AI-driven timetable generator capable of handling multiple faculty and classroom constraints required careful data modelling and prompt engineering. Efficient MongoDB schema design and optimized scheduling logic helped achieve reliable timetable generation.",
+    "featured": true
+  },
+  {
+    "id": "project-3",
+    "title": "SMYS Food Count - Meal Management App",
+    "description": "A role-based Android application developed for hostel meal management, allowing students to reserve meals while enabling administrators to monitor attendance, automate meal locking, and reduce food wastage.",
+    "image": "/images/projects/project1.png",
+    "tech": [
+      "Kotlin",
+      "Jetpack Compose",
+      "Firebase Firestore",
+      "WorkManager"
+    ],
+    "github": "https://github.com/Satwik0706/SMYS_FOOD_COUNT",
+    "demo": "",
+    "features": [
+      "Five role-based user portals",
+      "Meal booking and cancellation",
+      "Automatic meal locking using WorkManager",
+      "Sticky-copy meal selection",
+      "Firebase cloud synchronization",
+      "Designed for 108 active hostel users"
+    ],
+    "challenges": "Implementing scheduled meal locking and ensuring reliable background execution across Android devices was the primary challenge. Android WorkManager combined with Firebase synchronization provided a dependable and scalable solution.",
+    "featured": true
+  }
+]

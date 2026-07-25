@@ -1,0 +1,26 @@
+[
+  {
+    "id": "t1",
+    "year": "2022",
+    "title": "Completed Class X",
+    "description": "Graduated from Shri Sathya Sai Loka Seva Vidya Kendra, Alike, scoring 93% in the CBSE board examination."
+  },
+  {
+    "id": "t2",
+    "year": "2024",
+    "title": "Completed PUC & Joined BMSCE",
+    "description": "Completed Pre-University Course (PCMC) with 98.33% and began my Bachelor of Engineering in Computer Science and Engineering at BMS College of Engineering, Bengaluru."
+  },
+  {
+    "id": "t3",
+    "year": "2025",
+    "title": "Started Building Real Projects",
+    "description": "Focused on Data Structures & Algorithms while developing full-stack web applications and Android projects using modern technologies."
+  },
+  {
+    "id": "t4",
+    "year": "Present",
+    "title": "Learning, Building & Growing",
+    "description": "Continuously improving my problem-solving skills, exploring AI and full-stack development, and preparing for software engineering opportunities."
+  }
+]
